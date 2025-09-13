@@ -1,0 +1,9 @@
+
+# =========================
+# MySQL (root) 프로필 예시
+# =========================
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/${ROBOAI_DB_NAME:roboai_mvc}?useSSL=false&useUnicode=true&serverTimezone=Asia/Seoul&allowPublicKeyRetrieval=true
+    username: root
+    password: ${MYSQL_ROOT_PASSWORD:}
